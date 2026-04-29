@@ -13,34 +13,31 @@ We don't offer official support at the moment, but any issues can be reported vi
 
 This will work for Debian, Ubuntu and other Ubuntu-based distributions, like Xubuntu, Kubuntu or Mint.
 
-1. Install apt-transport-https to receive the package via HTTPS
+1. Add our repository address to your sources list and append our PGP signing key to be able to verify the downloaded package
 
-        sudo apt-get install apt-transport-https
+        echo "Types: deb
+        URIs: https://wire-app.wire.com/linux/debian
+        Suites: stable
+        Components: main
+        Signed-By:
+        $(wget -O- https://wire-app.wire.com/linux/releases.key | sed -e 's/^$/./' -e 's/^/ /')" | sudo tee /etc/apt/sources.list.d/wire-desktop.sources > /dev/null
 
-2. Import our PGP signing key to be able to verify the downloaded package
 
-        wget -q https://wire-app.wire.com/linux/releases.key -O- | sudo apt-key add -
+2. Update your local list of available packages
 
-3. Add our repository address to your sources list
+        sudo apt update
 
-        echo "deb [arch=amd64] https://wire-app.wire.com/linux/debian stable main" \
-          | sudo tee /etc/apt/sources.list.d/wire-desktop.list
+3. Install wire-desktop
 
-4. Update your local list of available packages
-
-        sudo apt-get update
-
-5. Install wire-desktop
-
-        sudo apt-get install wire-desktop
+        sudo apt install wire-desktop
 
 
 ### Update Wire on Debian-based distributions
 
 1. Run the commands:
 
-        sudo apt-get update
-        sudo apt-get upgrade
+        sudo apt update
+        sudo apt upgrade
 
 
 ### Installation with AppImage
