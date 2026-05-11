@@ -1,3 +1,5 @@
+# Linux is not officially supported. These instructions are provided as-is / best effort.
+
 ***
 Wire for Linux has comparable functionality with Wire for Windows and macOS, and calls, video calls, etc. work cross-platform. However, it is an experimental build and we expect to see some issues in day-to-day usage.
 We don't offer official support at the moment, but any issues can be reported via  https://github.com/wireapp/wire-desktop. 
