@@ -69,17 +69,6 @@ When the whole app crashed, it obviously can not write errors into log files, bu
   ~/Library/Application Support/WireInternal/logs/
   ```
 
-### Linux
-
-- Production:
-  ```
-  ~/.config/Wire/logs/
-  ```
-- Internal:
-  ```
-  ~/.config/WireInternal/logs/
-  ```
-
 ## App Settings
 
 Settings for the size of the Wire app window and its position on the screen are stored in:
@@ -104,17 +93,6 @@ Settings for the size of the Wire app window and its position on the screen are 
 - Internal:
   ```
   ~/Library/Application Support/WireInternal/config/
-  ```
-
-### Linux
-
-- Production:
-  ```
-  ~/.config/Wire/config/
-  ```
-- Internal:
-  ```
-  ~/.config/WireInternal/config/
   ```
 
 ## Chrome Cache

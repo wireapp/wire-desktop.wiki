@@ -11,7 +11,6 @@
 * [How to Use Start Parameters](#how-to-use-start-parameters)
   * [Windows](#windows)
   * [macOS](#macos)
-  * [Linux](#linux)
 
 ---
 
@@ -52,9 +51,9 @@ Example for Windows:
 --user_data_dir="C:\wire"
 ```
 
-Example for macOS / Linux:
+Example for macOS:
 ```
---user_data_dir="/home/wire"
+--user_data_dir="$HOME/wire"
 ```
 
 #### Enable Portable Mode
@@ -90,7 +89,7 @@ Example for Windows:
 --disable-web-security --user-data-dir="%TEMP%\chromedev"
 ```
 
-Example for macOS / Linux:
+Example for macOS:
 ```
 --disable-web-security --user-data-dir="/tmp/chromedev"
 ```
@@ -151,9 +150,3 @@ Alternative:
   # Start the Wire binary
   ./Wire --devtools
   ```
-
-### Linux
-
-1. Open a terminal
-2. Enter `/opt/Wire/wire-desktop` following a space and one of the parameters
-3. Press enter

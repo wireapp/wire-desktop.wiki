@@ -7,7 +7,6 @@ Welcome to the wire-desktop wiki!
 * [[Authenticity]]
 * [[Builds]]
 * [[Code Signing]]
-* [[Colorful emojis on Linux]]
 * [[Debugging Certificate Pinning]]
 * [[Installation Directories]]
 * [[Start Parameters]]
