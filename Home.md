@@ -9,7 +9,6 @@ Welcome to the wire-desktop wiki!
 * [[Code Signing]]
 * [[Colorful emojis on Linux]]
 * [[Debugging Certificate Pinning]]
-* [[How to install Wire for Desktop on Linux]]
 * [[Installation Directories]]
 * [[Start Parameters]]
 * [[Troubleshooting]]
